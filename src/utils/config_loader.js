@@ -1,6 +1,8 @@
 function loadConfig(){
     return{
-        databaseUrl: "localhost"
+        databaseUrl: {
+            url: "localhost"
+        }
     };
 }
 module.exports = loadConfig;
