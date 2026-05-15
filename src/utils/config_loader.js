@@ -1,6 +1,7 @@
 function loadConfig(){
     return{
-        databaseUrl: "localhost"
+        databaseUrl: process.env.DB_URL || "localhost",
+        environment: "production"
     };
 }
 module.exports = loadConfig;
